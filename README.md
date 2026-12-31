@@ -1,9 +1,9 @@
-# claude_yt_to_podcast
+# claude-yt-to-podcast
 
 Give Claude Code a YouTube link, or a screenshot of a video on your phone. It writes a summary and a short narrated podcast, and publishes both to a GitHub Pages site.
 
 - **Hear and read the results:** [daily-summaries](https://az9713.github.io/daily-summaries/) ([repo](https://github.com/az9713/daily-summaries))
-- **Read the design document:** [Seven ways to start a podcast episode](https://az9713.github.io/claude_yt_to_podcast/ways-to-run.html)
+- **Read the design document:** [Seven ways to start a podcast episode](https://az9713.github.io/claude-yt-to-podcast/ways-to-run.html)
 
 ## Why it exists
 
@@ -36,8 +36,8 @@ Claude does the reading and the writing, and the scripts do the rest. The full i
 You need a Mac with an Apple chip (M1 or later), [Homebrew](https://brew.sh), and [Claude Code](https://claude.com/claude-code).
 
 ```bash
-git clone https://github.com/az9713/claude_yt_to_podcast
-cd claude_yt_to_podcast
+git clone https://github.com/az9713/claude-yt-to-podcast
+cd claude-yt-to-podcast
 brew install gh
 gh auth login          # sign in to the GitHub account that owns the site
 bash setup_mac.sh      # installs the rest, copies the site, and tests the voice
@@ -58,8 +58,8 @@ In that session, type `/remote-control`, then send links and screenshots to it f
 It was built on Windows 11 with Git Bash. You need [Claude Code](https://claude.com/claude-code), Git, Google Chrome, [uv](https://docs.astral.sh/uv/), and Python 3.12 or later.
 
 ```bash
-git clone https://github.com/az9713/claude_yt_to_podcast
-cd claude_yt_to_podcast
+git clone https://github.com/az9713/claude-yt-to-podcast
+cd claude-yt-to-podcast
 
 winget install Gyan.FFmpeg
 pip install playwright yt-dlp
