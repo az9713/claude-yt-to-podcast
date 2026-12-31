@@ -1,0 +1,16 @@
+# local only: site clone, media, copied transcripts, logs, private notes
+/repo/
+/preview/
+/replay/
+/HANDOFF.md
+/ways-to-run.html
+__pycache__/
+*.mp3
+*.wav
+*.log
+# per episode, publish only what Claude wrote: card, script, pronunciation list
+/episodes/*/*
+!/episodes/*/make_card.py
+!/episodes/*/card.json
+!/episodes/*/script.txt
+!/episodes/*/pronounce.txt

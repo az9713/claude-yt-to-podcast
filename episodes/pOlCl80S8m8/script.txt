@@ -1,0 +1,37 @@
+From Forward Future, this is "Google DeepMind: AGI, Self-Improving AI, Gemini, AI Agents, and More!" The host is Matthew Berman. His guests are Logan Kilpatrick, who leads the product work on Google's tools for developers, and Melvin Johnson, who leads post-training for Gemini. I should tell you first that this episode is written by Claude. Claude is made by Anthropic, which competes with Google, and which comes up in the interview.
+
+Let us begin with the question that everybody in AI seems to be asking. Should AI improve itself, with no human in the loop? The short name for this is R S I, for recursive self-improvement. Berman puts it to Google plainly. Is that your goal?
+
+The answer is, I don't think so. And Kilpatrick's reason is not the one you might expect. He says that Google has some of the best researchers in the world, so why would you want them out of the loop? A person brings judgment, and a person brings taste, and in his view that is how you get the best result. Berman says he has never heard anybody say that.
+
+That does not mean that the machines are idle. Johnson says that models already do a lot of the work of building Gemini. That gives the team time for bigger ideas. But building a model takes many people, over many weeks, who keep track of what everyone else is doing. The models cannot do that yet. They are getting closer.
+
+Berman also asks why the big labs see this so differently. He thinks that Anthropic stands apart, with Google and OpenAI closer together. Neither guest explains the difference. Johnson says that this is the frontier right now, so people talk about it, and that the labs should discuss what the words mean.
+
+Now, a more down to earth puzzle. How do you make a model that people enjoy? Google has one called Gemini Neon. It has a relative called Carbon. Kilpatrick says that Carbon is smarter in many cases, and that people still gravitate to Neon, because it is quicker and more fun to work with.
+
+Johnson's team tried to put numbers on that feeling. Forget for a moment whether the code is correct, he says. What else makes you like a helper? It does not make things up. It does not do more than you asked. It does not do less than you asked. And it writes so that you can understand it. The team wrote down what excellent looks like for each of these, and then worked toward it.
+
+If you have children, you may like the next part. Each model is different, Johnson says, like each child. Push one to be more capable, and some of its good manners may slip. The difference is that his team can make several versions at once, some stronger, some better behaved, and then choose. And if they do not like any of them, they can go back and start again.
+
+The interview was recorded on a busy day. Google had just announced Gemini Titanium, a model built to defend software against attack. You cannot simply sign up for it. The skill that finds a hole in a system can be used to fix it, or to break in, so Google is choosing who gets access. Most companies would meet it inside a security product, and not directly.
+
+There is a new voice model as well, called Gemini Live Duplex. Think about how you talk with a friend. You listen, you think, and you speak, and these overlap. Many voice assistants hand the thinking to a second model, and that is why they sometimes ask you to wait a moment. This one is meant to do it all at once. Kilpatrick calls it the best of its kind in the world, and he is also open that it still has rough edges.
+
+So where does Google put its effort, when it has to serve Search, YouTube, the Gemini app, and big business customers? Kilpatrick is careful to say that he does not make that decision. But he is clear about the first priority, which is coding, and agents that can carry out work. If Google is not at the front there, he says, it's a miss.
+
+The last part is one that you can use tomorrow. Berman asks what they do with AI that other people may not have tried.
+
+Johnson texts it. In the morning, Gemini sends him a message about his day. Then he sends it small jobs, and puts the phone back in his pocket. Take his own example. He mails back a pair of shoes, and the package gets lost. Gemini tells him, and asks if it should file a claim. He says, just do it. He likes this because his mother or his father could do the same.
+
+Kilpatrick has changed how he works with his team. A few months ago, people worried that work would become lonely, just you and your agent in a locked room. For him, the opposite has happened. The agents now sit in the group conversations where the team already talks. He starts something, a colleague joins in with a better idea, and the agent runs with it. And before an agent writes any code, it looks to see if somebody else is already fixing the same problem.
+
+Then Berman admits something. He is getting more done than ever, and by the end of most days his attention is burned out. The others know the feeling. When you can do more, you also have to say no more often.
+
+Kilpatrick borrows the story of the shoes. An errand like that might once have slipped his mind. He would lose about fifty dollars, and never think of it again. Now his agents remind him. It is like a second job, he says, and the job is running his own life. His guess is that we will all go back to letting some things slide.
+
+What he would like is simple to describe. Say that he has one free hour. He does not want a list of everything that could fit into it. He wants help to choose what matters most. We are not there yet, he says. The models hand you everything.
+
+Until then, Johnson has a small tip. When Gemini sends him something useless, he tells it so, and it remembers.
+
+So here are two ideas to take with you. At Google, by this account, the human stays in the loop because the human makes the work better. And in your own life, the most helpful assistant may be the one that knows what to leave out.

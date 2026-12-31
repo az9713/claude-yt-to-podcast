@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Seven ways to start a podcast episode</title>
+<style>
+:root{--bg:#0f172a;--panel:#1e293b;--text:#e2e8f0;--soft:#cbd5e1;--muted:#94a3b8;--line:#334155;--pick:#2dd4bf;--warn:#fb923c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--soft);font:17px/1.6 "Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 20px 72px}
+h1,h2,h3{color:var(--text);line-height:1.25;text-wrap:balance}
+h1{font-size:2rem;margin:0 0 12px}
+h2{font-size:1.4rem;margin:56px 0 12px}
+h3{font-size:1.1rem;margin:0 0 6px}
+p,ul,ol{margin:0 0 14px;max-width:68ch}
+ul,ol{padding-left:1.3em}
+li{margin-bottom:6px}
+strong{color:var(--text)}
+a{color:var(--pick)}
+a:focus-visible{outline:2px solid var(--pick);outline-offset:3px}
+code{font:0.88em/1.5 Consolas,ui-monospace,monospace;color:var(--text);background:var(--panel);padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+.date{color:var(--muted);font-size:.95rem}
+.answer{background:var(--panel);border-radius:10px;padding:20px 22px;margin:24px 0 0}
+.answer p{max-width:none}
+.answer p:last-child{margin-bottom:0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.45}
+th{text-align:left;color:var(--muted);font-weight:600;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:bottom}
+td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--text);font-weight:600}
+td a{color:inherit;text-decoration-color:var(--muted);text-underline-offset:3px}
+.pick td:first-child{color:var(--pick)}
+.way{border-top:1px solid var(--line);padding:26px 0 12px}
+.state{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+.way.rec h3{color:var(--pick)}
+.flow{list-style:none;counter-reset:s;padding:0;margin:18px 0 20px;max-width:none}
+.flow li{counter-increment:s;display:grid;grid-template-columns:34px 130px 1fr;gap:0 12px;padding:10px 0;margin:0;position:relative}
+.flow li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--panel);color:var(--text);display:grid;place-items:center;font-size:.9rem;font-weight:600;position:relative;z-index:1}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:13px;top:38px;bottom:-10px;width:2px;background:var(--line)}
+.flow b{color:var(--text)}
+.caution{color:var(--warn);font-weight:600}
+@media(max-width:640px){
+ main{padding-top:32px}
+ h1{font-size:1.65rem}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ table,tbody,tr,td{display:block}
+ tr{border-bottom:1px solid var(--line);padding:14px 0}
+ td{border:0;padding:2px 0;display:grid;grid-template-columns:118px 1fr;gap:10px}
+ td:first-child{display:block;padding-bottom:6px;font-size:1.05rem}
+ td:not(:first-child)::before{content:attr(data-l);color:var(--muted)}
+ .flow li{grid-template-columns:34px 1fr}
+ .flow li span{grid-column:2}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Seven ways to start a podcast episode</h1>
+<p class="date">December 30, 2026. Options for the <a href="https://github.com/az9713/claude_yt_to_podcast">URL-or-screenshot-to-podcast workflow</a>. Only ways 1 and 2 exist today.</p>
+
+<div class="answer">
+<p><strong>Recommendation: the iPhone Shortcut (way 3).</strong> You tap Share, pick “Make podcast”, and the episode appears on the GitHub page. No Claude session stays open, and there is no known extra cost. The laptop must be on, online and signed in.</p>
+<p>Add the desktop icon (way 4) if you also want to start episodes on the laptop without opening Claude.</p>
+</div>
+
+<h2>What stays the same</h2>
+<p>Every way starts the same work. Claude gets the video’s transcript, writes the summary and the script, makes the audio, and publishes to <a href="https://az9713.github.io/daily-summaries/">daily-summaries</a>. The setup of that repo does not change. The ways differ only in how you send the request and which computer does the work.</p>
+<p>The work runs on your laptop today because the voice, the transcript browser and the publishing scripts are all there.</p>
+
+<h2>Comparison</h2>
+<table>
+<thead><tr><th>Way</th><th>You do this</th><th>Claude session kept open</th><th>Laptop on</th><th>Extra cost</th></tr></thead>
+<tbody>
+<tr><td><a href="#w1">1. Claude on the laptop</a></td><td data-l="You do this">Paste a URL or screenshot</td><td data-l="Open session">Only while it works</td><td data-l="Laptop on">Yes</td><td data-l="Extra cost">None</td></tr>
+<tr><td><a href="#w2">2. Phone to an open session</a></td><td data-l="You do this">Send it in the Claude app</td><td data-l="Open session">Yes, always</td><td data-l="Laptop on">Yes</td><td data-l="Extra cost">None</td></tr>
+<tr class="pick"><td><a href="#w3">3. iPhone Shortcut</a></td><td data-l="You do this">Share, then “Make podcast”</td><td data-l="Open session">No</td><td data-l="Laptop on">Yes, but requests can wait</td><td data-l="Extra cost">None known</td></tr>
+<tr><td><a href="#w4">4. Desktop icon</a></td><td data-l="You do this">Double-click, paste a URL</td><td data-l="Open session">No</td><td data-l="Laptop on">Yes</td><td data-l="Extra cost">None known</td></tr>
+<tr><td><a href="#w5">5. iPhone app with the laptop</a></td><td data-l="You do this">Share to the app</td><td data-l="Open session">No</td><td data-l="Laptop on">Yes, but requests can wait</td><td data-l="Extra cost">About $99 a year</td></tr>
+<tr><td><a href="#w6">6. iPhone app that does it all</a></td><td data-l="You do this">Share to the app</td><td data-l="Open session">No</td><td data-l="Laptop on">No</td><td data-l="Extra cost">About $99 a year, plus AI charges for each episode</td></tr>
+<tr><td><a href="#w7">7. Cloud run</a></td><td data-l="You do this">Same as way 3</td><td data-l="Open session">No</td><td data-l="Laptop on">No</td><td data-l="Extra cost">Not known</td></tr>
+</tbody>
+</table>
+
+<h2>Each way in detail</h2>
+
+<section class="way" id="w1">
+<h3>1. Claude on the laptop</h3>
+<p class="state">Works today.</p>
+<p>Start Claude Code in the project folder, paste the URL or screenshot, and close Claude when it reports that the episode is live. If a new session does not start by itself, add “Read WORKFLOW.md, then make this episode.”</p>
+<p><strong>Good for:</strong> trying new kinds of sources, because you can answer questions and ask for changes.<br><strong>Limit:</strong> you must be at the laptop.</p>
+</section>
+
+<section class="way" id="w2">
+<h3>2. Phone to an open session</h3>
+<p class="state">Works today. Not a good long-term answer.</p>
+<p>Leave a Claude session open on the laptop and send screenshots to it from your phone. An idle session uses no tokens, but each new message costs more as the conversation gets longer, so you must also clear it regularly.</p>
+<p><strong>Limit:</strong> if the session closes, or the laptop restarts, your phone has nothing to send to.</p>
+</section>
+
+<section class="way rec" id="w3">
+<h3>3. iPhone Shortcut (recommended)</h3>
+<p class="state">Not built.</p>
+<p>A Shortcut is a small automation in Apple’s own Shortcuts app. It appears in the Share menu like an app, but there is no app to build or maintain.</p>
+<ol class="flow">
+<li><b>Your phone</b><span>You tap Share in YouTube or Photos and pick “Make podcast”.</span></li>
+<li><b>GitHub inbox</b><span>The request waits in a small private repo, separate from <code>daily-summaries</code>.</span></li>
+<li><b>Your laptop</b><span>Windows Task Scheduler runs a small script every few minutes to look in the inbox. This check uses no tokens.</span></li>
+<li><b>Claude</b><span>The script starts Claude only when there is a new request. Claude makes one episode, then closes.</span></li>
+<li><b>GitHub page</b><span>The episode appears, as it does now.</span></li>
+</ol>
+<p><strong>After a shutdown:</strong> you only turn on the laptop and sign in. Task Scheduler is part of Windows and starts by itself. Requests sent while the laptop was off are still in the inbox.</p>
+<p><strong>One-time setup:</strong> you add the Shortcut to your phone and paste in a GitHub access key that can reach only the inbox.</p>
+<p><strong>Still to prove:</strong> the transcript step uses a browser that Claude controls. It is not yet tested in a session that no person has started.</p>
+</section>
+
+<section class="way" id="w4">
+<h3>4. Desktop icon</h3>
+<p class="state">Not built.</p>
+<p>A “Make podcast” icon on the laptop asks for a URL and starts Claude for that one episode. It uses the same script as way 3, so it is a small addition if you build that one.</p>
+<p><strong>Limit:</strong> it works only at the laptop.</p>
+</section>
+
+<section class="way" id="w5">
+<h3>5. iPhone app with the laptop</h3>
+<p class="state">Not built. Not recommended.</p>
+<p>A real app replaces the Shortcut, and the laptop still does the work. An app could show progress and a list of episodes, which a Shortcut cannot do well.</p>
+<p><strong>Limit:</strong> it needs an Apple Developer Program membership, about $99 a year, and a Mac or a cloud build service to make it. The result for you is almost the same as way 3.</p>
+</section>
+
+<section class="way" id="w6">
+<h3>6. iPhone app that does it all</h3>
+<p class="state">Not built. Not recommended.</p>
+<p>The phone gets the transcript, makes the voice and publishes. The laptop is not needed.</p>
+<p><strong>Limit:</strong> this is the largest build. The voice and transcript steps must be made again for the phone. The writing step needs a paid AI service, because an app cannot use the Claude login on your laptop. That breaks the no-added-cost rule of this project.</p>
+</section>
+
+<section class="way" id="w7">
+<h3>7. Cloud run</h3>
+<p class="state">Not built and not tested.</p>
+<p>A cloud computer does the laptop’s work. This is the option to test if you do not want to depend on the laptop.</p>
+<p><strong>Limit:</strong> YouTube often blocks requests from data centers, and the transcript step depends on YouTube. A cloud version could also add cost. The first step would be a small test: can a free cloud run get one transcript?</p>
+</section>
+
+<h2>What the automatic ways cost</h2>
+<p>Ways 3, 4 and 5 start Claude with the command <code>claude -p</code>. Anthropic’s help page says this command <a href="https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan">still draws from your subscription limits</a> (checked December 30, 2026). If Claude Code is signed in with a paid Claude plan, there is no separate bill. Each episode uses part of the same allowance as your other Claude work.</p>
+<p>Three things could change that:</p>
+<ul>
+<li><strong>Usage credits.</strong> If they are on in your Claude account, work beyond your limits is charged. Check that this setting is off.</li>
+<li><strong>A paid API key on the laptop.</strong> It could be charged instead of your plan. Check that none is set.</li>
+<li><strong>A new rule.</strong> Anthropic planned to move <code>claude -p</code> out of the plan limits in June 2026, then paused the change. If it returns, the automation should stop until you approve it again.</li>
+</ul>
+
+<h2>How long an episode takes</h2>
+<p>These are the times on December 30, 2026 from the request to the live page.</p>
+<ul>
+<li><strong>All-In, an 80-minute video:</strong> about 13 minutes. The laptop was making no other audio for most of that time.</li>
+<li><strong>Commure and Google DeepMind, sent a few minutes later:</strong> about 41 and 38 minutes. They overlapped with All-In and with each other, and the audio is made mostly one at a time.</li>
+<li><strong>Two more videos, sent together that afternoon:</strong> about 1 hour 50 minutes for both. The laptop was short of memory and also went to sleep for 20 minutes.</li>
+</ul>
+<p>Ways 3 and 5 add up to a few minutes, because the laptop looks in the inbox at intervals.</p>
+
+<h2>Risks of running without a person</h2>
+<ul>
+<li><span class="caution">Public without review.</span> With automatic publishing, a mistake goes straight to the public site. One early draft described an example as a real event, and it was corrected before it was published.</li>
+<li><span class="caution">Silent stops.</span> A Claude login can expire, and then nothing runs. A long-lived login token from <code>claude setup-token</code> would reduce this risk. The script should also tell you when an episode fails.</li>
+<li><span class="caution">Transcript changes.</span> The transcript panel has worked for 10 of 10 videos. If YouTube changes the page, episodes stop until the script is repaired.</li>
+<li><span class="caution">Storage.</span> The free audio storage (10 GB) will fill up as episodes are added. Easier requests could mean more episodes and an earlier date.</li>
+</ul>
+
+<h2>Two decisions before building</h2>
+<ol>
+<li><strong>Is it acceptable that the laptop must be on?</strong> If yes, choose way 3. If no, test way 7 first.</li>
+<li><strong>Should episodes publish automatically, or wait for approval?</strong> A safe start is approval for the first few episodes, then automatic if they are good.</li>
+</ol>
+</main>
+</body>
+</html>

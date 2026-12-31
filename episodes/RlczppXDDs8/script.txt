@@ -1,0 +1,41 @@
+From Latent Space, this is "How AI Agents are Transforming Healthcare." The guest is Dhruv Parthasarathy, the chief technology officer of a company called Commure, and the host is Basil Chatha. If you have ever stared at a medical bill and wondered how anybody arrived at that number, this one is for you.
+
+Start with a simple picture. You go to a restaurant, you eat, you pay, and the restaurant has its money. Now imagine a restaurant where somebody else pays for part of the meal, weeks later. That somebody can say you were not entitled to the soup. They can say the soup was not necessary. Or they can agree to pay twenty dollars, send fifteen, and say nothing. It is then up to the restaurant to notice.
+
+That is roughly what it feels like, Dhruv says, to run a small medical practice in the United States. The doctor has to check your insurance, guess your share, collect it before you walk out of the door, and then chase the insurance company for the rest. Even at practices that are well run, he says, fifteen to twenty percent of claims come back rejected the first time.
+
+He did not plan to work on any of this. Almost ten years ago he was part of a young company called Athelas, which made a blood testing device for the home. You put in a drop of blood, a camera looks at it through a microscope, and software counts the cells. That matters a great deal if you are going through chemotherapy, because the treatment can weaken your defenses so much that an ordinary infection becomes dangerous.
+
+The engineers loved the technology. Then they met the billing. Doctors would only use the device if they could be paid for the monitoring, so the company offered to handle the paperwork. And the paperwork turned out to be the bigger problem. One step led to another, from billing, to notes, to patient intake, to the medical record itself. In twenty twenty-three, Athelas merged with Commure, and today the combined company wants to supply everything a practice needs, in one place.
+
+So why should a patient care about a doctor's paperwork? Because it is changing who your doctor works for. The host brings up a chart. In twenty twelve, about sixty percent of doctors worked in independent practices. By twenty twenty-four, it was closer to forty-two percent.
+
+Dhruv sees two reasons. The first is exhaustion. Nobody goes to medical school to argue with an insurer. The second is strategy. Hospitals make much of their money from a few expensive things, like cancer care, heart procedures, and knee surgery. So they buy the clinics where those patients first show up. They even have a word for the money that escapes, and the word is leakage. If your knee is going to cost a hundred dollars, the hospital would like ninety-nine of them to stay in the family.
+
+What gets lost, he thinks, is the personal side. People remember a time when they knew their doctor by name, and perhaps met in the grocery store. Now it can feel like dealing with a corporation.
+
+His cure starts with the back office. Doctors themselves, he says, do not earn much more than they used to once you allow for inflation, although they still earn very well. It is everything around them that has grown. If software could take that cost down to almost nothing, then opening a practice could be as easy as starting a small technology company. More practices would mean more competition, and more pressure on prices.
+
+He would change some rules, too. He finds it crazy that losing your job can mean losing your health coverage. And he thinks you should know the price before you agree to the treatment, as you do almost everywhere else.
+
+Now to the part about AI. Follow one patient through the system. You call for an appointment, and an AI voice may answer. Your family doctor faxes a referral, yes, really, a fax, and software reads it, because the specialist who answers first usually gets the patient. Before you arrive, the doctor receives a short brief on why you are coming. During the visit, a recorder listens and writes the note. Then the note becomes a bill.
+
+That note taking tool has been the big hit. Doctors used to spend their evenings writing notes, he says, and now the note is done when the visit ends. But if you are thinking of starting a company that does only this, Dhruv has bad news. He says the moment has passed.
+
+Then comes the fight over money. When an insurer refuses to pay, the practice can appeal. At Commure, he says, seventy percent of those appeals are now written and sent by an AI agent. That is the company's own number.
+
+But the insurance companies have agents, too. A practice's bot can call an insurer, and another bot can pick up the phone. Dhruv calls it an arms race. You have to join in, or you do not get your money. And there is a trap. Some insurers write into their contracts that bots are not allowed to call them. If they catch yours too often, they could end the relationship.
+
+His own advice is to stop thinking about the phone. By the time you are arguing, you have already lost part of the value. He compares it to a new car, which is worth less every day after you drive it away. The better place to use AI is at the very beginning, so that the first claim is right.
+
+What happens to the people who did this work? He says that the health systems he works with are spending less on billing teams, but that most of them want to grow and could not find enough billers. Some of the staff are moving to the front desk, or to bringing in new patients. Keep in mind that this is the view of a company that sells the software.
+
+There is also a story about ownership. General Catalyst, the investment firm that helped to create Commure, has a company that bought an entire hospital system in Ohio, called Summa Health. The host asks if it is a kind of laboratory. Dhruv does not like that word. Experiments can go badly, he says, and a hospital that people depend on cannot afford that. He talks about skin in the game. If you keep telling hospitals that they could be run much better, then own one, and show them.
+
+So the same investor now stands behind a hospital system and behind a company that supplies its software. Dhruv says that all of the AI note taking at Summa runs through Commure.
+
+The last lesson is for anybody who builds things, in any field. AI has made his engineers much faster. You might expect them to plan less. But when you can run very fast, he says, you can also run very fast in the wrong direction, so a bad decision costs more than it used to. His teams now spend more time on design before they build, not less.
+
+And they still send engineers out to sit with the customer. The boss of a hospital asks for AI, and the people below do not know what to buy. Somebody has to go in, understand the real problem, and turn a wish into something that works. But he adds a warning. If you only build one special thing for each customer, you have a consulting business. Every project has to make the common product better. He does not think that this job will disappear, because every new wave of technology leaves people asking the same question. What do I actually do with it?
+
+One idea ties all of this together. The hard part of healthcare is not always the medicine. Sometimes it is the twenty dollar bill that comes back as fifteen, and the hours that somebody spends to find out why. If machines take over those hours on both sides, we might get cheaper care. Or we might only get a faster argument. This conversation does not settle that.
