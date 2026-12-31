@@ -1,0 +1,29 @@
+The research firm SemiAnalysis closes the year with an episode called "Anthropic Hit Two Trillion Dollars. Can It Double?" Four of its analysts sit down to talk about models, money, and memory, and the host, Jordan Nanos, wants predictions that can be checked. Before we start, you should know that this summary was written by Claude, and that Claude is made by Anthropic. So one of the subjects today is the company that made the writer.
+
+The first surprise is about computer chips. For most of twenty twenty-six, it seemed impossible to rent a GPU. Now, the analysts say, the market has flipped. If you want to run a model, you can get what you want, when you want it. Training is another matter, and it still takes most of the supply.
+
+The second surprise is where the new money comes from. Joey Brookhart, who used to cover software stocks, says that the answer is cybersecurity. Large companies began signing deals in September, he says, for twenty to fifty million dollars. By the end of the year, he was hearing about banks and deals of one hundred million or more. He pictures demand as a staircase. Coding was the big step this year, and cyber is the next one. He also thinks that it's stickier. A programmer can change models in a minute, but a security system runs all the time.
+
+Then there is the news of the day. Google has just said that an attacker stole code from two of its Gemini models. The analysts talk as if the weights were taken, meaning the trained model itself. Google has not said that. But the discussion is still useful, because it's about what protects a leading lab.
+
+Part of the answer used to be weak. Rivals could train their own models on the answers of a better one, which is called distillation. Brookhart says that Anthropic started to shut that down in August. If the copying stops, he argues, what matters is how much computing power you can put into training, and the richest labs will pull ahead again. The host sees the catch. If nobody can copy the answers any more, the next idea is to steal the model.
+
+They have some sharp words for the big labs, too. One analyst says that these companies can hold back whatever they don't want to release, cut off whole industries, and push in public for more regulation. Somebody asks if that is just Anthropic. The reply is that big AI wants regulation.
+
+Sagar Kumathe spent four years at a memory company, and he says that this was the year when he no longer had to explain his job. Memory became scarce, and people noticed it in the price of a phone or a game console. He also tells a darker story, from South Korea. The people who work for Samsung and Hynix are doing very well, he says, and there were stories about Porsches being sold out in Seoul. Meanwhile, the stock market has dropped, and the news is about empty streets. He wonders if that divide is a preview for the rest of us.
+
+Now for the predictions. Andrew Megalaa goes first. He says that by the first of August, you will be able to make a playable video game, with the graphics of a big studio, in fewer than ten prompts. They even choose the test. It should be something like The Sims, except that you run a memory factory.
+
+Brookhart is next. He thinks that the first three months of twenty twenty-seven will be the best quarter so far for new AI revenue, because ordinary large companies have hardly started to spend. After that, he says, he has no clue.
+
+Then they get to Anthropic. In January, he says, investors would have been very happy to see its yearly revenue rate go from nine billion to thirty billion dollars. A company filing puts it at about eighty-one billion at the end of October. So how high can the valuation go? The host tries four trillion, and that is too easy. They settle on four point seven five trillion, at any moment in twenty twenty-seven, counting all the stock options. Brookhart takes the over. It's just one more double, somebody says.
+
+And what if it doesn't double? The host does say that there would be other problems. But they joke that the podcast doesn't discuss the bear case, because that is for paying clients. It's a good joke, and it's also worth remembering while you listen. You are hearing one side.
+
+Kumathe's prediction is about hardware. Everyone watches the GPUs, but he is just as excited about the ordinary processors, the CPUs. Here is the reason. When an AI agent works, the model runs on a GPU, but the tools and the code around it run on CPUs. GPUs are getting faster much more quickly than CPUs are. So to keep up, you need a lot more CPUs. AMD now expects its server processor sales to more than double next year.
+
+He also bets on memory. The profit margin on DRAM, the working memory in almost every device, is around ninety percent today. He says that it will still be above eighty-five percent at the end of next year. His argument is that you could cut the price in half and still have a huge margin. That is true, but it's close. If you start at ninety-two percent and halve the price, you land at eighty-four. He would lose his bet by one point.
+
+For the rest of us, the message is simple. Don't wait for a cheap phone. The host still has an old iPhone with a smashed back and a worn battery, and he is hoping for lower prices. His colleagues are not kind about it. If memory gets cheaper, they tell him, Apple will just keep the difference.
+
+At the end, each of them has to describe the coming year in one word. One says reacceleration. Another says belief. And Kumathe says pandemonium, because one week he is the biggest believer in memory in the world, and the next week it's dead. Those are opinions, and they are not financial advice. But the three bets have dates and numbers on them. The first one comes due on the first of August.

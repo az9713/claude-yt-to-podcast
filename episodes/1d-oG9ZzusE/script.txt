@@ -1,0 +1,23 @@
+What happens to mathematicians when a machine can prove things better than they can? Doron Zeilberger, a mathematician at Rutgers University, has an answer that will annoy almost everybody in the field. Stop proving things. Or at least, stop insisting on it. Samuel Allen Alexander, who is a mathematician and a philosopher, reads the new essay aloud on YouTube and argues with it along the way. One note before we start. This episode was written by Claude, an AI made by Anthropic, and Claude is mentioned in the essay.
+
+Zeilberger's story goes like this. For twenty-three hundred years, ever since Euclid, mathematics has meant one thing. You start from a few basic rules, and you prove everything else, step by step. Then computers arrived. First they learned to check proofs. Now they can write them, and some of those proofs are too much for any human to follow. So proving things isn't fun any more, Zeilberger says. The machines do it faster, and they do it better.
+
+Alexander agrees that the change was sudden. At the start of twenty twenty-six, a proof-checking program called Lean was something for specialists. By the end of the year, if your result isn't checked in Lean, it hardly counts.
+
+And Alexander has a theory about why this hurts so much. There are two kinds of mathematicians. The puzzle solvers love a hard proof because it's hard. The illuminators want to understand the universe. For a whole lifetime, Alexander says, the jobs, the promotions, and the top journals went to the puzzle solvers. And that is exactly the skill that AI has just taken over.
+
+So far, the two of them mostly agree. Then comes the Riemann hypothesis, probably the most famous open question in mathematics, until this November. A proof was released, seventeen million lines of computer code, and the Lean community has certified that it's correct. Zeilberger shrugs. So what? We already knew that it was true. We had so much evidence that it was as certain as the laws of physics. The proof is just a rubber stamp.
+
+Alexander can't accept that. Think about twin primes, which are prime numbers that come in pairs, like eleven and thirteen. We've found an enormous number of them. Do they go on forever? Nobody has proved it. Maybe there is a last pair, and it's bigger than a one with a trillion zeros after it. You could search for the rest of your life and never know. In mathematics, a lot of examples is not an answer.
+
+Zeilberger has a deeper point, though. Mathematics is infinite. Sooner or later, even the machines will run out of proofs, and most of what is true will never be proved by anyone. So why not go looking for those truths, and accept very good evidence instead?
+
+Here Alexander gets suspicious. For centuries, being rigorous was hard, and nobody wanted to give it up. Now a computer makes it easy, and suddenly it's time to let it go? That sounds like a puzzle solver, Alexander says, who only ever cared about the difficulty. It's a good line. But to be fair to Zeilberger, it doesn't quite fit. This is a very old campaign. Zeilberger published an essay about semi-rigorous mathematics in nineteen ninety-three, when rigor was still expensive.
+
+My favorite part is a small duel about one number. It's called zeta of five. Take every whole number, raise it to the fifth power, turn each one into a fraction, and add them all up. Is the result itself a fraction? This year, with the help of AI, it was proved that it isn't. Zeilberger finds the proof ugly, and says that it wasn't needed. Fractions are incredibly rare among all the numbers. So if you pick a number, and there's no obvious reason for it to be a fraction, it won't be one.
+
+Alexander turns that argument around. Numbers that you can describe in English are incredibly rare too. So, by the same logic, zeta of five almost certainly can't be described in English. But we just described it. The trick is that nobody picked this number at random. The odds for a random number don't tell you about the one in front of you.
+
+By this point, Alexander wants to give Zeilberger a hug. The essay is interesting, but it doesn't convince. Still, both of them are hopeful about the future. When Newton and Leibniz invented calculus, it solved so many problems at once that you could have thought that mathematics was finished. It was just getting started. Alexander thinks that we are in the same place today, like newborn cubs opening their eyes for the first time. People will probably still be paid to do mathematics. It just may not look like the mathematics that we know.
+
+And maybe there is a job in the middle of this argument that neither of them quite names. A machine can now tell us that something is true. Somebody still has to tell us why.
