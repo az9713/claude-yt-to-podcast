@@ -1,6 +1,6 @@
 # Workflow: from a URL or a screenshot to a published episode
 
-These are the instructions that Claude Code follows. Start it in this folder and write: "Read WORKFLOW.md, then make this episode: URL" (or attach a screenshot).
+These are the instructions that Claude Code follows when it gets a link or a screenshot. The Python commands for Mac and Windows are in [CLAUDE.md](CLAUDE.md).
 
 ## Steps
 1. **Find the video.** From a screenshot, read the title and channel, then run `yt-dlp --flat-playlist --print "%(id)s | %(title)s | %(channel)s" "ytsearch5:TITLE CHANNEL"`. For a new video, list the channel's `/videos` page instead. Get the exact title from YouTube oEmbed.

@@ -31,11 +31,31 @@ The text for all eight episodes made so far is in [`episodes/`](episodes).
 
 Claude does the reading and the writing, and the scripts do the rest. The full instructions that Claude follows are in [WORKFLOW.md](WORKFLOW.md).
 
-## Setup
+## Setup on a Mac
 
-It was built and used on Windows 11 with Git Bash. Other systems are not tested, and `render_low.py` and `publish.py` look for ffmpeg in its Windows (WinGet) folder.
+You need a Mac with an Apple chip (M1 or later), [Homebrew](https://brew.sh), and [Claude Code](https://claude.com/claude-code).
 
-You need [Claude Code](https://claude.com/claude-code), Git, Google Chrome, [uv](https://docs.astral.sh/uv/), and Python 3.12 or later.
+```bash
+git clone https://github.com/az9713/claude_yt_to_podcast
+cd claude_yt_to_podcast
+brew install gh
+gh auth login          # sign in to the GitHub account that owns the site
+bash setup_mac.sh      # installs the rest, copies the site, and tests the voice
+```
+
+On December 30, 2026, the setup, transcript, audio, and local publishing steps passed on a clean GitHub-hosted Mac with an Apple chip. The final push to GitHub was not part of that test.
+
+To keep it ready for requests from your phone, connect the Mac to power, leave the lid open, and start Claude with `caffeinate`, which stops the Mac from going to sleep:
+
+```bash
+caffeinate -is claude
+```
+
+In that session, type `/remote-control`, then send links and screenshots to it from the Claude app. Type `/clear` after an episode or two, because a long session uses more of your plan. After a restart, start it again.
+
+## Setup on Windows
+
+It was built on Windows 11 with Git Bash. You need [Claude Code](https://claude.com/claude-code), Git, Google Chrome, [uv](https://docs.astral.sh/uv/), and Python 3.12 or later.
 
 ```bash
 git clone https://github.com/az9713/claude_yt_to_podcast
@@ -46,7 +66,7 @@ pip install playwright yt-dlp
 
 # Kokoro needs Python 3.10 to 3.12, so the voice has its own environment
 uv venv ~/.venvs/podcast --python 3.12
-uv pip install --python ~/.venvs/podcast/Scripts/python.exe kokoro soundfile numpy faster-whisper pip
+uv pip install --python ~/.venvs/podcast/Scripts/python.exe "torch<2.16" kokoro soundfile numpy faster-whisper pip
 
 # the site that receives the episodes
 git clone -c core.autocrlf=false https://github.com/az9713/daily-summaries repo
@@ -56,11 +76,9 @@ git clone -c core.autocrlf=false https://github.com/az9713/daily-summaries repo
 
 ## Make an episode
 
-Start Claude Code in this folder and write:
+Start Claude Code in this folder and paste a YouTube link or a screenshot. `CLAUDE.md` tells Claude what to do with it.
 
-```text
-Read WORKFLOW.md, then make this episode: https://www.youtube.com/watch?v=VIDEO_ID
-```
+Publish from one computer at a time. If two computers publish at the same moment, GitHub rejects the second one.
 
 ## Limits
 

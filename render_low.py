@@ -5,15 +5,25 @@ from pathlib import Path
 T0 = time.time()
 E = Path(__file__).parent / "episodes" / sys.argv[1]
 S = Path(__file__).parent / "scripts"
-FF = next(Path(os.environ["LOCALAPPDATA"]).glob("Microsoft/WinGet/Packages/Gyan.FFmpeg*/*/bin"))
-os.environ["PATH"] += os.pathsep + str(FF)
+WIN = os.name == "nt"
+if WIN:  # WinGet does not put ffmpeg on PATH; on a Mac, Homebrew does
+    FF = next(Path(os.environ["LOCALAPPDATA"]).glob("Microsoft/WinGet/Packages/Gyan.FFmpeg*/*/bin"))
+    os.environ["PATH"] += os.pathsep + str(FF)
 os.environ.setdefault("OMP_NUM_THREADS", "4")
 class M(ctypes.Structure):
     _fields_ = [("l", ctypes.c_ulong), ("load", ctypes.c_ulong)] + [(n, ctypes.c_ulonglong) for n in ("tp", "ap", "tc", "ac", "tv", "av", "ae")]
+def free_mb():
+    if WIN:
+        m = M(); m.l = ctypes.sizeof(m)
+        ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
+        return min(m.ap, m.ac) // 2**20
+    try:  # macOS: percent of memory that is available, and total bytes
+        level, size = subprocess.run(["sysctl", "-n", "kern.memorystatus_level", "hw.memsize"], capture_output=True, text=True).stdout.split()
+        return int(size) * int(level) // 100 // 2**20
+    except (OSError, ValueError):
+        return 10**6  # not known: do not block the render
 def need(mb):
-    m = M(); m.l = ctypes.sizeof(m)
-    ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
-    if min(m.ap, m.ac) // 2**20 < mb: sys.exit(f"{E.name}: memory low, stopped, run again later")
+    if free_mb() < mb: sys.exit(f"{E.name}: memory low, stopped, run again later")
     if time.time() - T0 > 560: sys.exit(f"{E.name}: time limit, run again")
 need(2500)
 sys.path.insert(0, str(S))
