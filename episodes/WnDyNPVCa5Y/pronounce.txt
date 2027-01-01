@@ -1,0 +1,6 @@
+Riemann => [Riemann](/ɹˈimˌɑn/)
+Baez => [Baez](/bˈIɛz/)
+Euler => [Euler](/ˈYləɹ/)
+Euclid => [Euclid](/jˈuklɪd/)
+Terence Tao => Terence [Tao](/tˈW/)
+Lean => lean
